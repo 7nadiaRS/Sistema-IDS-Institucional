@@ -1,0 +1,10 @@
+# Ignorar el archivo de credenciales secretas
+.env
+
+# Ignorar el entorno virtual de Python
+venv/
+__pycache__/
+
+# Ignorar archivos de bitácoras y reportes generados en las pruebas
+bitacora_sitios.txt
+REPORTE_EJECUTIVO_*.txt
